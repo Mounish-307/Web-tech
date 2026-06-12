@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+header{
+padding: 5px;
+margin: 0;
+margin-left: 10px;
+}
+.h1 {
+font-family: roboto;
+}
+.headdiv{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 40px;
+}
+a{
+    color: black;
+    text-decoration: none;
+    margin-right: 20px;
+    margin-top: -46px;
+    font-size: 12.5pt;
+    font-family: "Montserrat",monospace;
+}
+a:hover{
+color: rgb(179, 50, 50);
+
+}
+.tagline{
+color: white;
+font-family:"Montserrat",monospace ;   
+ 
+}
